@@ -1,0 +1,3 @@
+# Configuração da instância do Dagster (copiada para o DAGSTER_HOME no Dockerfile)
+telemetry:
+  enabled: false

@@ -1,0 +1,5 @@
+# Extra para abrir os notebooks no seu computador:
+#   pip install -r requirements-notebooks.txt
+# (o pycaret_diabetes.ipynb continua sendo para o Colab: o PyCaret exige Python 3.9 a 3.11)
+-r requirements.txt
+jupyter

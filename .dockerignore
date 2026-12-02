@@ -1,0 +1,13 @@
+# Arquivos que NÃO entram na imagem Docker
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.tmp_dagster_home_*/
+modelos/
+dados/
+*.ipynb
+*.joblib
+projeto_completo.txt
+exportar_projeto.ps1
+fonte_teste.csv

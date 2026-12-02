@@ -1,0 +1,22 @@
+services:
+  dagster:
+    build: .                      # usa o Dockerfile desta pasta
+    container_name: dagster_diabetes
+    ports:
+      - "3000:3000"               # http://localhost:3000 no seu navegador
+    environment:
+      DIABETES_FONTE: "https://raw.githubusercontent.com/plotly/datasets/master/diabetes.csv"
+      PASTA_DADOS: "/opt/dagster/app/dados"
+      PASTA_MODELOS: "/opt/dagster/app/modelos"
+      INTERVALO_SENSOR_SEGUNDOS: "60"
+    volumes:
+      # Pastas do container ligadas a pastas do seu computador:
+      # o que o Dagster salvar em /opt/dagster/app/modelos aparece em .\modelos
+      - ./modelos:/opt/dagster/app/modelos
+      - ./dados:/opt/dagster/app/dados
+      # Histórico do Dagster sobrevive quando o container é recriado
+      - dagster_home:/opt/dagster/dagster_home
+    restart: unless-stopped
+
+volumes:
+  dagster_home:

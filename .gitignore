@@ -1,2 +1,20 @@
+# Ambientes virtuais
 .venv/
 venv/
+
+# Cache do Python e do Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Modelos treinados: são gerados pelo treinar.py (ou pelo Dagster),
+# não precisam ir para o Git
+modelos/
+*.joblib
+
+# Base baixada pelo Dagster e arquivos internos do Dagster
+dados/
+.tmp_dagster_home_*/
+dagster_home/
+
+# Arquivos de apoio (não fazem parte do projeto)
+projeto_completo.txt

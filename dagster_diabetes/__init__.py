@@ -1,0 +1,1 @@
+"""Workflow do Dagster: observa a fonte, baixa a base, treina e salva os modelos."""
