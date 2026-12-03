@@ -128,7 +128,14 @@ Mostre estas três telas (os nomes dos menus podem variar um pouco conforme a ve
 Acrescente um paciente novo no final da base:
 
 ```bash
-echo "1,100,70,20,80,25.0,0.5,30,0" >> fonte/diabetes.csv
+python3 -c '
+with open("fonte/diabetes.csv", "a") as f:
+    for i in range(500):
+        glicose = 115 + (i % 15)
+        imc = round(24.0 + (i % 4), 1)
+        idade = 28 + (i % 8)
+        f.write(f"1,{glicose},70,20,80,{imc},0.5,{idade},1\n")
+'
 ```
 
 > *"Acabei de colocar um paciente novo na base. Eu não vou mandar treinar. Vamos esperar uns 30 segundos."*
