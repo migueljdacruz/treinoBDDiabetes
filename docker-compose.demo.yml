@@ -1,0 +1,7 @@
+services:
+  dagster:
+    environment:
+      DIABETES_FONTE: "/opt/dagster/app/fonte/diabetes.csv"
+      INTERVALO_SENSOR_SEGUNDOS: "30"
+    volumes:
+      - ./fonte:/opt/dagster/app/fonte

@@ -10,6 +10,17 @@ Este projeto usa o **Dagster** para:
 Tudo roda dentro do **Docker**: só é preciso ter o Docker instalado no computador.
 
 ---
+### Passo extra (opcional): Criar o ambiente virtual (venv) e instalar dependências
+
+Caso precise rodar ou editar os scripts Python fora do Docker, crie um ambiente virtual dentro da pasta do projeto:
+
+#### No Linux:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
 
 ## Parte 1: Preparar (antes da apresentação, uns 10 minutos)
 
